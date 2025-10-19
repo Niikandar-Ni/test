@@ -1,3 +1,4 @@
+```mermaid
 erDiagram
     USERS {
         int user_id PK
@@ -100,3 +101,4 @@ erDiagram
     USERS ||--o{ SHOP_REVIEWS : writes
     USERS ||--o{ USER_ADDRESSES : manages
     USER_ADDRESSES ||--o{ ORDERS : is_used_for
+```
